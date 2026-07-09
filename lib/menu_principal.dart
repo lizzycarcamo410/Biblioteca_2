@@ -5,6 +5,8 @@ import 'formulario_prestamos.dart';
 import 'listado_prestamos.dart';
 import 'informacion.dart';
 import 'datos_globales_muestra.dart';
+import 'formulario_autores.dart';
+import 'listado_autores.dart';
 
 class MenuPrincipal extends StatelessWidget {
   const MenuPrincipal({super.key});
@@ -85,6 +87,30 @@ class MenuPrincipal extends StatelessWidget {
                 );
               },
               child: const Text("Datos Globales"),
+            ),
+
+            ElevatedButton(
+              onPressed: () {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(
+                    builder: (context) => const FormularioAutores(),
+                  ),
+                );
+              },
+              child: const Text("Registrar Autor"),
+            ),
+
+            ElevatedButton(
+              onPressed: () {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(
+                    builder: (context) => const ListadoAutores(),
+                  ),
+                );
+              },
+              child: const Text("Listado de Autores"),
             ),
           ],
         ),
